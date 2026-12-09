@@ -9,7 +9,7 @@ $$f(x)=\sin x$$
 
 %% col-break:b:secondary %%
 
-$$y=2f(x)$$
+$$y=-f(x)$$
 
 
 %% col-end %%

@@ -7,4 +7,3 @@ e.g. an error found in testing can be fixed in implementation.
 
 
 ---
-- **Subject map:** [[Computing|Computing]]

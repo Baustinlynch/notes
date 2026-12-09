@@ -1,5 +1,3 @@
-
-
 - **Subject map:** [[Maths|Maths]]
 
 Differentiation has **2 descriptions:**

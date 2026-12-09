@@ -6,4 +6,3 @@
 - [[SDD/Implementation/Selection and conditional constructs]]
 
 ---
-- **Subject map:** [[Computing|Computing]]

@@ -17,4 +17,3 @@ fullName = firstName & " " & lastName
 Programs execute one line of code after another. Python programs execute in sequence.
 
 ---
-- **Subject map:** [[Computing|Computing]]

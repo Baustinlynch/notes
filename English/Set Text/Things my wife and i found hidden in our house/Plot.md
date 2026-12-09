@@ -23,4 +23,6 @@ This creates tension between;
 
 **Ambiguity & Reader interpretation**
 The ending refuses to give the reader closure;
-- The couple believes that they have "cleansed" the house 
+- The couple believes that they have "cleansed" the house
+
+---

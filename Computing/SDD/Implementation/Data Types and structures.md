@@ -35,4 +35,3 @@ An array is a variable with multiple values in it. Like a variable, an array can
 cities[2]
 ```
 ---
-- **Subject map:** [[Computing|Computing]]

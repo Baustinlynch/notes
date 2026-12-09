@@ -26,4 +26,3 @@ END IF
 ### Complex
 Depends on the result of two or more conditional statements being true or false. Complex conditions make use of logical operators (**AND, OR, NOT**).
 ---
-- **Subject map:** [[Computing|Computing]]

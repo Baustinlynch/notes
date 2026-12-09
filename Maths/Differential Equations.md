@@ -2,8 +2,8 @@ A **Differential equation** is an equation with a derivative in it.
 $$\frac{dy}{dx}=7x-1~~~~ \frac{ds}{dt}3t^2-7t+4$$
 They can be solved to find an expression for $y$,$s$ etc.
 This can be done by **integrating**, for example:
-$$\frac{dx}{dy}=8x$$
-$$\int \frac{dy}{dx}dx=\int 8x~dx$$
+$$\frac{\Delta x}{\Delta y}=8x$$
+$$\int \frac{\Delta y}{\Delta x}\Delta x=\int 8x~\Delta x$$
 $$\underline{y=4x^2+c}$$
 ==🔴^^General equation^^==
 More information is needed to find the value of $c$.

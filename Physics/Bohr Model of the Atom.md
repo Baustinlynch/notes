@@ -12,3 +12,6 @@ This is because it is the easier of the two representations to draw, it is the o
 A hydrogen atom has only one electron, but this electron can occupy any one of these energy levels. The electron may also move to any of the possible energy levels.
 The **energy level** closest to the **nucleus** (the level with the lowest energy) is called **the ground level ($E_0$)** - An **electron** in this **energy level** is said to be in the **ground state**.
 An **electron** can reach a distance so far away from the **nucleus** that the **electron** can escape from the atom - We say the **electron** has reached  the **ionisation level** (where it has **0 Joules of  energy**). When this happens, the **atom** is said to be in an **ionisation state**.
+
+---
+- **Subject map:** [[Physics/Bohr Model of the Atom]]

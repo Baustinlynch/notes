@@ -1,0 +1,1 @@
+- Motif: A recurring image, object, phrase, or idea that appears repeatedly throughout

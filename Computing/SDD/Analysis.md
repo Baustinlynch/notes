@@ -9,4 +9,3 @@ The document created during the analysis stage is called the **software specific
 
 (Related: [[Analysis]] covers the same stage in more detail, and [[Development methodologies]] sits alongside this in the SDD process.)
 ---
-- **Subject map:** [[Computing|Computing]]

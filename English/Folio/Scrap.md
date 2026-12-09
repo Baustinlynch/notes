@@ -4,4 +4,3 @@
 Traditional cinemas are an important part of local communities, and a way for consumers to access high quality **filmmaking**, and a higher quality viewing experience, rather than being at home. Traditional cinemas also allow for more ambitious films to be created, as publishers (according to the film **industry**) films make up to 1.752x more per viewing in cinemas rather than on streaming platforms.
 
 ---
-- **Subject map:** [[English|English]]

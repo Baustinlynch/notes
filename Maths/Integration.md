@@ -70,5 +70,16 @@ $n \neq -1$
 ### Examples:
 1. $\int(5x+4)^3dx=\frac{1}{5\times{4}}(5x+4)^4+c$
 
+## Integration of sinx and cosx
+$$\int \sin x~dx=-\cos x+c$$
+$$\int \cos x~dx=\sin x+c$$
+==🔴This **is** on the formula list==
+### Examples
+1. Find $\int 7\sin x~dx=\color{blue}7\int \sin x~dx$
+   $=\color{blue}-7\cos x+c$
+2. Find $\int\left( 8\cos y-5\sin y+\frac{6}{y^3} \right)~dy=\color{blue}\int(8\cos y-5\sin y+6y^{-3})~dy$
+   $\color{blue}=8\sin y+5\cos y+\frac{6}{-2}$
+
+
 ---
 - **Subject map:** [[Maths|Maths]]

@@ -30,10 +30,6 @@
 - [[Critical Essay - The Crucible/Allegorical nature of The Crucible]]
 - [[Critical Essay - The Crucible/Accusations]]
 - [[Critical Essay - The Crucible/The psychology of hysteria]]
-- [[English/Homework/Week Beginning the 17th]]
-- [[English/Homework/HW for 1.10.26]]
-- [[English/Homework/RUAE homework for 9.9.26]]
-- [[English/Homework/RUAE for 16.9.26]]
 
 ---
 *Converted from Excalidraw canvas*
