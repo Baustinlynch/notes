@@ -4,7 +4,7 @@ tags: [sub-note, differentiation]
 
 # Differentiation - Leibniz Notation
 
-Another way of writing the derivative is: (linked to the [[Distance formula|gradient between two points]])
+Another way of writing the derivative is:
 $$\frac{dy}{dx}=\frac{\text{difference in y}}{\text{difference in x}}=\frac{\text{y-step}}{\text{x-step}}=\frac{\Delta y}{\Delta x}$$
 $$\frac{dy}{dx}=f'(x)$$
 

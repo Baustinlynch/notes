@@ -1,4 +1,4 @@
-For the graph of $y=f(x+a)$, slide the graph of $f(x)$horizontally.
+For the graph of $y=f(x+a)$, slide the graph of $f(x)$ horizontally.
 - if a > 0 the graph slides to the left by $a$
 - if a < 0 the graph slides to the right by $a$
 ### Example:

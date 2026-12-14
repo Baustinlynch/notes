@@ -15,3 +15,8 @@ $$\lambda_{o}=\lambda_{s}\left( 1\pm \frac{v_{s}}{c} \right)$$
 $$Z=\frac{\Delta \lambda}{\lambda_{\text{source at rest}}}\left[ \frac{{\lambda_{observed}-\lambda_{\text{source}}}}{\lambda_{source}} \right]$$
 $$Z=\frac{\Delta \lambda}{\lambda_{\text{rest}}}=\frac{v}{c}$$
 ### Example:
+A car sounds its horn at 440 Hz while moving towards a stationary observer at 30 m/s. Speed of sound = 340 m/s.
+$$f_o = 440 \times \left(\frac{340}{340-30}\right) = 440 \times \frac{340}{310} \approx 482.6 \text{ Hz}$$
+
+---
+- **Subject map:** [[Physics|Physics]]

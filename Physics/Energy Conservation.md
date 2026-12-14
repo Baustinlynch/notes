@@ -1,6 +1,6 @@
 Energy cannot be created nor destroyed, only changed form
 
-(For the forces acting down a slope used here, see [[Forces on an incline plane]].)
+(For the forces acting down a slope used here, see [[Forces on an inclined plane]].)
 
 ### Example:
 ![[Energy conservation example diagram.excalidraw]]

@@ -44,7 +44,7 @@
 ### Maths
 - [[Area between two curves]]
 - [[Area under a Curve]]
-- [[Circle]]
+- [[Circles]]
 - [[Conditions for tangency of a straight line and a quadratic]]
 - [[School/Maths/Curve Sketching]]
 - [[Differential Equations]]

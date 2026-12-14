@@ -30,10 +30,10 @@ $$\text{energy of incident photons}=hf_0+E_k$$
    B) Find the maximum kinetic energy of the emitted electrons.
    $E_{\text{incident}}=\text{work function}+E_{k}$
    $9.95\times 10^{-19}=6.72\times 10^{-19}+E_{k}$
-   $E_{k}=3.225\times{10}^{-19}$
+   $E_{k}=3.225\times 10^{-19}$
    $\to \text{can then work out their velocity}$
    $E_{k}=\frac{1}{2}mv^2$
-   $3.225\times{10}^{-19}= \frac{1}{2}\times{9}.11\times 10^{-31}\times v^2$
+   $3.225\times 10^{-19}= \frac{1}{2}\times 9.11\times 10^{-31}\times v^2$
 
 
 ---

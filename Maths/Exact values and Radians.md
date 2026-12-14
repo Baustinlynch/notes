@@ -17,10 +17,10 @@ $$\text{centimetres}\leftrightarrow\text{inches}$$
 
 ![[Radians **definition**.excalidraw|692]]
 
-| Arc          | Angle in degrees | Angle in radians                             |
-| ------------ | ---------------- | -------------------------------------------- |
-| Whole circle | 360°             | $\frac{\pi d}{r}=\frac{\pi\times2r}{r}=2\pi$ |
-| Half         | 180°             |                                              |
+|| Arc          | Angle in degrees | Angle in radians                             |
+|| ------------ | ---------------- | -------------------------------------------- ||
+|| Whole circle | 360°             | $\frac{\pi d}{r}=\frac{\pi\times2r}{r}=2\pi$ ||
+|| Half         | 180°             | $\pi$                                        ||
 
 #### Exact values:
 
