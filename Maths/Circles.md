@@ -42,7 +42,7 @@ $$(x-a)^2+(y-b)^2=r^2$$
    $(x-3)^2+(y-2)^2=65$
 
 ## Intersection of a line and a circle
-![[Drawing 2026-12-07 12.13.37.excalidraw|692]]
+![[Circle intersections.excalidraw|692]]
 ### Example:
 1. Find the points of intersection of the line $y=x+1$ and the circle $x^2+y^2=5$
    Substitute $x+1$ for $y$ into the equation of the circle:
@@ -105,14 +105,14 @@ $\therefore$ Line is a tangent
 
 %% col-end %%
 ## Equation of a Tangent to a Circle
-![[Drawing 2026-12-09 14.46.42.excalidraw|644]]
+![[Circle centre (s,t).excalidraw|644]]
 A tangent makes a right angle with the radius at the point of contact so:
 $$m_{\tan}\times m_{rad}=-1$$
 Then we can find the equation of the tangent using:
 $$y-t=m_{\tan}(x-s)$$
 ### Example:
 Find the equation of the tangent to the circle $x^2+y^2\color{yellow} -4\color{black}x+\color{green}6\color{black}y-4=0$ at the point (3,1) ==🔴(a,b)==.
-![[Drawing 2026-12-09 14.53.10.excalidraw]]
+![[Circle equation.excalidraw]]
 $\color{yellow}2g\color{black}=-4$
 $g=-2$
 $\color{green}2f\color{black}=6$
@@ -143,8 +143,28 @@ $y=-\frac{1}{4}x+\frac{7}{4}$ or $4y=-x+7$
 1. Determine how, if at all, the following circles intersect:
    - $x^2+y^2-8x+6y-11=0$
    - $x^2+y^2+4x-10y+4=0$
-![[Drawing 2026-12-11 09.14.24.excalidraw|692]]
+![[Two circles intersection.excalidraw|692]]
 
 Determine how, if at all the following circles intersect:
 - $x^2+y^2-2x-4y-4=0$
 - $(x-4)^2+(y-6)^2=4$
+
+## Past Paper Questions (exambank.scot)
+### Circles
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q3](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q3) | Circles | 4 | |
+| 2026 | [2026 Paper 2 Q4](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q4) | Circles | 2 | |
+| 2025 | [2025 Paper 1 Q9](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q9) | Circles | 4 | |
+| 2025 | [2025 Paper 2 Q14a](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q14) | Circles | 2 | |
+| 2025 | [2025 Paper 2 Q14b](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q14) | Circles | 2 | |
+| 2025 | [2025 Paper 2 Q14c](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q14) | Circles | 3 | |
+| 2024 | [2024 Paper 1 Q7](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q7) | Circles | 4 | |
+| 2024 | [2024 Paper 1 Q13b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q13) | Circles | 4 | |
+| 2024 | [2024 Paper 2 Q10a](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q10) | Circles | 2 | |
+| 2024 | [2024 Paper 2 Q10b](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q10) | Circles | 2 | |
+| 2023 | [2023 Paper 2 Q11a](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q11) | Circles | 3 | |
+| 2023 | [2023 Paper 2 Q11b](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q11) | Circles | 3 | |
+| 2023 | [2023 Paper 2 Q15](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q15) | Circles | 4 | |
+| 2022 | [2022 Paper 1 Q14a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q14) | Circles | 2 | |
+| 2022 | [2022 Paper 1 Q14a (ii)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q14) | Circles | 2 | |

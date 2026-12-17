@@ -6,7 +6,7 @@ tags: [sub-note, differentiation]
 
 ![[Stationary points.excalidraw|550]]
 ### Natures of stationary points
-![[Natures of stationary points.excalidraw|640]]
+![[Nature of stationary points.excalidraw|640]]
 
 To check the nature of a stationary point (SP) we investigate the signs of $f'(x)$ on either side of the SP.
 

@@ -58,3 +58,75 @@ We use these servers to store our data such as emails, photos, and financial tra
 - It is vulnerable to cyber-attacks such as hacking.
 - Users have limited control over the remotely located hardware.
 - Can experience technical issues, such as downtime.
+
+## Past Paper Questions (exambank.scot)
+### Uses of CAD
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2025 | [3e](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q3) | Uses of CAD | 2 | |
+| 2023 | [3g](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q3) | Uses of CAD | 2 | |
+| 2022 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q1) | Uses of CAD | 2 | |
+| 2021 | [4e](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q4) | Uses of CAD | 2 | |
+| 2017 | [1a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q1) | Uses of CAD | 2 | |
+| 2017 | [1a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q1) | Uses of CAD | 2 | |
+| 2016 | [1b (i)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q1) | Uses of CAD | 1 | |
+| 2016 | [1b (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q1) | Uses of CAD | 1 | |
+
+### CAD libraries and stock models
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [5h (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | CAD libraries and stock models | 2 | |
+| 2022 | [1c (i)](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q1) | CAD libraries and stock models | 2 | |
+| 2018 | [2c](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q2) | CAD libraries and stock models | 2 | |
+| 2016 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q1) | CAD libraries and stock models | 2 | |
+
+### Modelling concepts
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2a](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q2) | Modelling concepts | 2 | |
+| 2026 | [2g](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q2) | Modelling concepts | 1 | |
+| 2025 | [3c](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q3) | Modelling concepts | 2 | |
+| 2024 | [2d](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q2) | Modelling concepts | 2 | |
+| 2024 | [2f](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q2) | Modelling concepts | 2 | |
+| 2023 | [1a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q1) | Modelling concepts | 1 | |
+| 2023 | [1a (iii)](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q1) | Modelling concepts | 2 | |
+| 2022 | [2a](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q2) | Modelling concepts | 2 | |
+| 2022 | [2b](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q2) | Modelling concepts | 2 | |
+| 2022 | [2d](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q2) | Modelling concepts | 1 | |
+| 2021 | [4h](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q4) | Modelling concepts | 2 | |
+| 2018 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q1) | Modelling concepts | 2 | |
+| 2018 | [1h (i)](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q1) | Modelling concepts | 1 | |
+| 2018 | [1h (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q1) | Modelling concepts | 1 | |
+| 2017 | [1e](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q1) | Modelling concepts | 2 | |
+
+### File types
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [1g (i)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | File types | 2 | |
+| 2026 | [2f (i)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q2) | File types | 1 | |
+| 2026 | [2f (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q2) | File types | 1 | |
+| 2025 | [2e](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q2) | File types | 2 | |
+| 2024 | [1b](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | File types | 2 | |
+| 2024 | [2c (i)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q2) | File types | 1 | |
+| 2024 | [2c (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q2) | File types | 1 | |
+| 2023 | [3d](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q3) | File types | 2 | |
+| 2023 | [5f](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q5) | File types | 2 | |
+| 2022 | [1c (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q1) | File types | 1 | |
+| 2021 | [3b](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q3) | File types | 2 | |
+| 2021 | [4g](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q4) | File types | 1 | |
+| 2019 | [3a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2019_p1_q3) | File types | 2 | |
+| 2019 | [3a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2019_p1_q3) | File types | 1 | |
+| 2018 | [2a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q2) | File types | 1 | |
+
+### Cloud computing and cloud storage
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [1g (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Cloud computing and cloud storage | 2 | |
+| 2025 | [4g](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q4) | Cloud computing and cloud storage | 2 | |
+| 2024 | [2b](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q2) | Cloud computing and cloud storage | 2 | |
+| 2023 | [3e](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q3) | Cloud computing and cloud storage | 2 | |
+| 2021 | [4i (i)](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q4) | Cloud computing and cloud storage | 2 | |
+| 2021 | [4i (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q4) | Cloud computing and cloud storage | 2 | |
+| 2018 | [6e](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q6) | Cloud computing and cloud storage | 2 | |
+| 2017 | [2b (i)](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q2) | Cloud computing and cloud storage | 2 | |
+| 2017 | [2b (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q2) | Cloud computing and cloud storage | 2 | |

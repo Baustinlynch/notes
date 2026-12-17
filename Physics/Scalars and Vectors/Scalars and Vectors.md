@@ -18,6 +18,3 @@
 You describe the direction of a vector using a 3 figure bearing.
 
 Vectors can be split into components, see [[Resolving vectors]].
-
----
-- **Subject map:** [[Physics|Physics]]

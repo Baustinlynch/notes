@@ -79,3 +79,23 @@ f(x)=x/3|blue|label:f^{-1}(x)
 
 ---
 - **Subject map:** [[Maths|Maths]]
+
+## Past Paper Questions (exambank.scot)
+### Composite and inverse functions
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q5a (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q5) | Composite and inverse functions | 2 | |
+| 2026 | [2026 Paper 1 Q5a (ii)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q5) | Composite and inverse functions | 1 | |
+| 2026 | [2026 Paper 1 Q5b](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q5) | Composite and inverse functions | 1 | |
+| 2026 | [2026 Paper 1 Q12b (ii)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q12) | Composite and inverse functions | 1 | |
+| 2026 | [2026 Paper 2 Q3](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q3) | Composite and inverse functions | 3 | |
+| 2025 | [2025 Paper 2 Q4](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q4) | Composite and inverse functions | 3 | |
+| 2025 | [2025 Paper 2 Q12a](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q12) | Composite and inverse functions | 2 | |
+| 2024 | [2024 Paper 1 Q5](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q5) | Composite and inverse functions | 3 | |
+| 2024 | [2024 Paper 2 Q8a](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q8) | Composite and inverse functions | 2 | |
+| 2024 | [2024 Paper 2 Q8b](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q8) | Composite and inverse functions | 2 | |
+| 2023 | [2023 Paper 1 Q13a (i)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Composite and inverse functions | 1 | |
+| 2023 | [2023 Paper 1 Q13a (ii)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Composite and inverse functions | 2 | |
+| 2023 | [2023 Paper 1 Q13b (i)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Composite and inverse functions | 1 | |
+| 2023 | [2023 Paper 2 Q6](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q6) | Composite and inverse functions | 3 | |
+| 2022 | [2022 Paper 1 Q3](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q3) | Composite and inverse functions | 3 | |

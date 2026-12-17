@@ -11,6 +11,7 @@ Profiles are drawn on work planes which are offset away from each other. They ar
 ## Answering a loft question
 
 ![](https://user-cdn.hackclub-assets.com/01a09013-e536-70e9-b011-6214748f09c8/Loft.png)
+<!-- External image reference: https://user-cdn.hackclub-assets.com/01a09013-e536-70e9-b011-6214748f09c8/Loft.png -->
 
 1. Sketch the profile to the dimensions shown
 2. **Offset** work plane 30mm
@@ -27,6 +28,7 @@ To create a twist, we use the rails feature. Rails connect each vertex in a 3D s
 ### Answering a loft with rails question
 
 ![](https://cdn.hackclub.com/01a09023-1277-738c-93a2-ea4ed6815bc6/Loft-Rails2.png)
+<!-- External image reference: https://cdn.hackclub.com/01a09023-1277-738c-93a2-ea4ed6815bc6/Loft-Rails2.png -->
 
 1. Sketch the profile to the dimensions shown
 2. **Offset** work plane 30mm

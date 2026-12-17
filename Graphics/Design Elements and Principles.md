@@ -49,8 +49,28 @@ Contrast is using different, often opposite aspects to create visual interest an
 
 ### Exam tech
 - **Colours** - black vs white, light vs dark, contrasting colors
-- **Typefaces** - use of different fonts, sand serif vs serif, italics vs standard, capitals vs lower case.
+- **Typefaces** - use of different fonts, sans serif vs serif, italics vs standard, capitals vs lower case.
 - **Line** - Curved lines vs straight lines, vertical vs horizontal.
 - **Shapes** - circular vs rectangular, cropped images  vs columns of text, 2D drawings vs 3D drawings.
 
 ### 
+
+## Past Paper Questions (exambank.scot)
+### Design elements and principles
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 2 | |
+| 2026 | [1b](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 2 | |
+| 2026 | [1c](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 2 | |
+| 2026 | [1d](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 2 | |
+| 2026 | [1e](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 2 | |
+| 2026 | [1f](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | Design elements and principles | 1 | |
+| 2025 | [1b](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | Design elements and principles | 2 | |
+| 2025 | [1c](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | Design elements and principles | 2 | |
+| 2025 | [1d](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | Design elements and principles | 1 | |
+| 2025 | [1e](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | Design elements and principles | 1 | |
+| 2025 | [1f](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | Design elements and principles | 2 | |
+| 2025 | [4h](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q4) | Design elements and principles | 2 | |
+| 2024 | [1g](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | Design elements and principles | 1 | |
+| 2024 | [3f (i)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q3) | Design elements and principles | 2 | |
+| 2024 | [3f (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q3) | Design elements and principles | 2 | |

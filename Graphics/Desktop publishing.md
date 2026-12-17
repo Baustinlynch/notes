@@ -145,3 +145,61 @@ To avoid costly mistakes, proofs are printed and checked before the final print 
 
 ---
 - **Subject map:** [[Graphics|Graphics]]
+
+## Past Paper Questions (exambank.scot)
+### DTP terms and techniques
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [1h (i)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | DTP terms and techniques | 2 | |
+| 2026 | [1h (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | DTP terms and techniques | 2 | |
+| 2026 | [1i](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q1) | DTP terms and techniques | 1 | |
+| 2026 | [5a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | DTP terms and techniques | 1 | |
+| 2026 | [5a (iii)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | DTP terms and techniques | 1 | |
+| 2026 | [5a (iv)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | DTP terms and techniques | 1 | |
+| 2026 | [5d](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | DTP terms and techniques | 2 | |
+| 2025 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | DTP terms and techniques | 2 | |
+| 2025 | [1g](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q1) | DTP terms and techniques | 5 | |
+| 2025 | [4i](https://exambank.scot/higher-graphic-communication/question/modern_2025_p1_q4) | DTP terms and techniques | 3 | |
+| 2024 | [1a](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | DTP terms and techniques | 2 | |
+| 2024 | [1d](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | DTP terms and techniques | 1 | |
+| 2024 | [1e](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | DTP terms and techniques | 2 | |
+| 2024 | [1f](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | DTP terms and techniques | 1 | |
+| 2023 | [5c](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q5) | DTP terms and techniques | 2 | |
+
+### Typefaces and justification
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [5b](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | Typefaces and justification | 2 | |
+| 2024 | [1c](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | Typefaces and justification | 2 | |
+| 2018 | [6c](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q6) | Typefaces and justification | 2 | |
+| 2018 | [6d](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q6) | Typefaces and justification | 1 | |
+| 2018 | [6i](https://exambank.scot/higher-graphic-communication/question/modern_2018_p1_q6) | Typefaces and justification | 1 | |
+| 2017 | [3c](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q3) | Typefaces and justification | 1 | |
+| 2017 | [3d](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q3) | Typefaces and justification | 1 | |
+| 2016 | [2a (iii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Typefaces and justification | 2 | |
+| 2016 | [2g (i)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Typefaces and justification | 1 | |
+| 2016 | [2g (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Typefaces and justification | 1 | |
+
+### Pre-press
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [5a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | Pre-press | 1 | |
+| 2026 | [5a (v)](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | Pre-press | 1 | |
+| 2026 | [5c](https://exambank.scot/higher-graphic-communication/question/modern_2026_p1_q5) | Pre-press | 1 | |
+| 2024 | [1h (i)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | Pre-press | 1 | |
+| 2024 | [1h (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2024_p1_q1) | Pre-press | 1 | |
+| 2023 | [5d](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q5) | Pre-press | 1 | |
+| 2022 | [2h](https://exambank.scot/higher-graphic-communication/question/modern_2022_p1_q2) | Pre-press | 2 | |
+| 2021 | [5g](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q5) | Pre-press | 2 | |
+| 2021 | [5h](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q5) | Pre-press | 2 | |
+| 2021 | [5i](https://exambank.scot/higher-graphic-communication/question/modern_2021_p1_q5) | Pre-press | 1 | |
+| 2016 | [2h (i)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Pre-press | 1 | |
+| 2016 | [2h (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Pre-press | 2 | |
+
+### Colour
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2023 | [5a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q5) | Colour | 2 | |
+| 2017 | [3b](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q3) | Colour | 2 | |
+| 2016 | [2a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Colour | 2 | |
+| 2015 | [6a](https://exambank.scot/higher-graphic-communication/question/modern_2015_p1_q6) | Colour | 2 | |

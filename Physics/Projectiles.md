@@ -21,6 +21,22 @@ We fed the width of each of the masks into the light gate controller, and it mea
 To keep the experiment fair, we kept the surface that the car was rolling down, the position of the light gate, and the position that the car was released from the same.
 As you can see in our data, we changed the angle of the rolling surface, and the higher the angle, the higher the acceleration on average.
 
-
----
-- **Subject map:** [[Physics|Physics]]
+## Past Paper Questions (exambank.scot)
+### Motion: equations and graphs
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q1](https://exambank.scot/higher-physics/question/modern_2026_p1_q1) | Motion equations and graphs | 1 | |
+| 2026 | [2026 Paper 2 Q2a](https://exambank.scot/higher-physics/question/modern_2026_p2_q2) | Motion equations and graphs | 3 | |
+| 2025 | [2025 Paper 1 Q1](https://exambank.scot/higher-physics/question/modern_2025_p1_q1) | Motion equations and graphs | 1 | |
+| 2025 | [2025 Paper 1 Q2](https://exambank.scot/higher-physics/question/modern_2025_p1_q2) | Motion equations and graphs | 1 | |
+| 2025 | [2025 Paper 2 Q1a (i)](https://exambank.scot/higher-physics/question/modern_2025_p2_q1) | Motion equations and graphs | 1 | |
+| 2025 | [2025 Paper 2 Q1a (ii)](https://exambank.scot/higher-physics/question/modern_2025_p2_q1) | Motion equations and graphs | 3 | |
+| 2024 | [2024 Paper 1 Q1](https://exambank.scot/higher-physics/question/modern_2024_p1_q1) | Motion equations and graphs | 1 | |
+| 2024 | [2024 Paper 1 Q2](https://exambank.scot/higher-physics/question/modern_2024_p1_q2) | Motion equations and graphs | 1 | |
+| 2024 | [2024 Paper 2 Q2b (i)](https://exambank.scot/higher-physics/question/modern_2024_p2_q2) | Motion equations and graphs | 2 | |
+| 2023 | [2023 Paper 1 Q1](https://exambank.scot/higher-physics/question/modern_2023_p1_q1) | Motion equations and graphs | 1 | |
+| 2023 | [2023 Paper 1 Q2](https://exambank.scot/higher-physics/question/modern_2023_p1_q2) | Motion equations and graphs | 1 | |
+| 2023 | [2023 Paper 1 Q5](https://exambank.scot/higher-physics/question/modern_2023_p1_q5) | Motion equations and graphs | 1 | |
+| 2023 | [2023 Paper 2 Q1a](https://exambank.scot/higher-physics/question/modern_2023_p2_q1) | Motion equations and graphs | 3 | |
+| 2023 | [2023 Paper 2 Q1b](https://exambank.scot/higher-physics/question/modern_2023_p2_q1) | Motion equations and graphs | 3 | |
+| 2023 | [2023 Paper 2 Q1c](https://exambank.scot/higher-physics/question/modern_2023_p2_q1) | Motion equations and graphs | 2 | |

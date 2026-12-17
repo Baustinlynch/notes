@@ -1,3 +1,0 @@
-
----
-- **Subject map:** [[Maths|Maths]]

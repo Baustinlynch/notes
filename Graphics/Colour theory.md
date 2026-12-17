@@ -17,3 +17,12 @@ Cool colours give the impression of calm and have a soothing effect.
 
 **Warm Colours**
 Warm colours are vivid and energetic and can give you the impression of danger.
+
+## Past Paper Questions (exambank.scot)
+### Colour
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2023 | [5a (i)](https://exambank.scot/higher-graphic-communication/question/modern_2023_p1_q5) | Colour | 2 | |
+| 2017 | [3b](https://exambank.scot/higher-graphic-communication/question/modern_2017_p1_q3) | Colour | 2 | |
+| 2016 | [2a (ii)](https://exambank.scot/higher-graphic-communication/question/modern_2016_p1_q2) | Colour | 2 | |
+| 2015 | [6a](https://exambank.scot/higher-graphic-communication/question/modern_2015_p1_q6) | Colour | 2 | |

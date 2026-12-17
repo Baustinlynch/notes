@@ -7,7 +7,7 @@ $$\cos(A\pm B)=\cos A\cos B\mp \sin A\sin B$$
    $=\cos( \frac{3\pi}{12} +\frac{2\pi}{12})$
    $=\cos( \frac{\pi}{4} +\frac{\pi}{6} )$
    $=\cos \frac{\pi}{4}\cos \frac{\pi}{6}-\sin \frac{\pi}{4}\sin \frac{\pi}{6}$
-   ![[Drawing 2026-11-09 12.14.01.excalidraw|229]]
+   ![[Cos addition formula values.excalidraw|229]]
    $=\frac{1}{\sqrt{ 2 }}\times \frac{\sqrt{ 3 }}{2}-\frac{1}{\sqrt{ 2 }}\times \frac{1}{2}$
    $=\frac{\sqrt{ 3 }}{2\sqrt{ 2 }}-\frac{1}{2\sqrt{ 2 }}$
    $=\frac{\sqrt{ 3 }-1}{2\sqrt{ 2 }}$
@@ -20,3 +20,23 @@ $$\cos(A\pm B)=\cos A\cos B\mp \sin A\sin B$$
 
 ---
 - **Subject map:** [[Maths|Maths]]
+
+## Past Paper Questions (exambank.scot)
+### Addition and double angle formulae
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 1 Q4b (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 4 | |
+| 2026 | [2026 Paper 1 Q4b (ii)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 2 | |
+| 2026 | [2026 Paper 1 Q4c](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 2 Q15](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q15) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 1 | |
+| 2025 | [2025 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2024 | [2024 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2023 | [2023 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 2 | |
+| 2023 | [2023 Paper 1 Q4b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 3 | |
+| 2023 | [2023 Paper 1 Q13b (ii)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Addition and double angle formulae | 3 | |
+| 2022 | [2022 Paper 1 Q7a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q7) | Addition and double angle formulae | 1 | |

@@ -5,7 +5,7 @@ We only have one good method — using a graph.
    $(x+7)(x-1)\geq 0$
    ==🔴 Must draw a graph==
    Roots: $\underline{x=-7, x=1}$
-   ![[Drawing 2026-10-30 09.12.05.excalidraw]]
+   ![[Quadratic inequality regions.excalidraw]]
    **Ans:** $x\le-7$, $x\ge 1$
 
 ---

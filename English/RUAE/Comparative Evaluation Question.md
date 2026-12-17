@@ -7,7 +7,7 @@
 | WW1 still has a strong grip on our collective imagination  |             |
 
 ### WW1 still has a deep place in the minds of the public.
-Passage 1 states that the first world war still has a "powerful grip on our collective imagination", and Passage 2 states that even after so long since the first world war, it is still deeply ingrained in our media and that it's presence has "never been greater".
+Passage 1 states that the first world war still has a "powerful grip on our collective imagination", and Passage 2 states that even after so long since the first world war, it is still deeply ingrained in our media and that its presence has "never been greater".
 
 ### The effects of the war can still be directly seen even today.
 Passage 1 says that, regarding the first world war, Britain continues to speak of a "lost generation", and passage 2 states that, in his small French town, with its own history of sacrifice during the great war, "It's almost impossible to imagine the effect on this tiny community of these fatalities over the years"

@@ -48,6 +48,22 @@ Calculate the equivalent dose rate for their experiment.
 $$\dot{H}=\frac{H}{t}$$
 $$\dot{H}=\frac{20X10^{-6}}{4}$$
 $$\dot{H}=5X10^{-6}Svh^{-1}$$
-
----
-- **Subject map:** [[Physics|Physics]]
+## Past Paper Questions (exambank.scot)
+### Nuclear reactions
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q14](https://exambank.scot/higher-physics/question/modern_2026_p1_q14) | Nuclear reactions | 1 | |
+| 2026 | [2026 Paper 2 Q6a (i)](https://exambank.scot/higher-physics/question/modern_2026_p2_q6) | Nuclear reactions | 1 | |
+| 2026 | [2026 Paper 2 Q6a (ii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q6) | Nuclear reactions | 4 | |
+| 2025 | [2025 Paper 1 Q12](https://exambank.scot/higher-physics/question/modern_2025_p1_q12) | Nuclear reactions | 1 | |
+| 2025 | [2025 Paper 2 Q6a (i)](https://exambank.scot/higher-physics/question/modern_2025_p2_q6) | Nuclear reactions | 1 | |
+| 2025 | [2025 Paper 2 Q6a (ii)](https://exambank.scot/higher-physics/question/modern_2025_p2_q6) | Nuclear reactions | 4 | |
+| 2025 | [2025 Paper 2 Q6b (i)](https://exambank.scot/higher-physics/question/modern_2025_p2_q6) | Nuclear reactions | 1 | |
+| 2024 | [2024 Paper 1 Q12](https://exambank.scot/higher-physics/question/modern_2024_p1_q12) | Nuclear reactions | 1 | |
+| 2024 | [2024 Paper 1 Q13](https://exambank.scot/higher-physics/question/modern_2024_p1_q13) | Nuclear reactions | 1 | |
+| 2023 | [2023 Paper 1 Q12](https://exambank.scot/higher-physics/question/modern_2023_p1_q12) | Nuclear reactions | 1 | |
+| 2023 | [2023 Paper 2 Q7a (i) (A)](https://exambank.scot/higher-physics/question/modern_2023_p2_q7) | Nuclear reactions | 1 | |
+| 2023 | [2023 Paper 2 Q7a (i) (B)](https://exambank.scot/higher-physics/question/modern_2023_p2_q7) | Nuclear reactions | 1 | |
+| 2022 | [2022 Paper 1 Q13](https://exambank.scot/higher-physics/question/modern_2022_p1_q13) | Nuclear reactions | 1 | |
+| 2022 | [2022 Paper 1 Q14](https://exambank.scot/higher-physics/question/modern_2022_p1_q14) | Nuclear reactions | 1 | |
+| 2020 | [2020 Paper 1 Q16](https://exambank.scot/higher-physics/question/modern_2020_p1_q16) | Nuclear reactions | 1 | |

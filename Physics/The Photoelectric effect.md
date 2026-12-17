@@ -1,4 +1,4 @@
-![[Drawing 2026-11-17 12.09.28.excalidraw|446]]
+![[Photoelectric effect electroscope.excalidraw|505]]
 The leaf falls if it is illuminated with UV light. This causes the metal plate to eject electrons (negative charges). The greater the irradiance of the light, the more electrons would be emitted.
 White light will **not** cause this effect, no matter how intense it is. This would work for other metals; zinc is used as it is convenient.
 
@@ -35,6 +35,22 @@ $$\text{energy of incident photons}=hf_0+E_k$$
    $E_{k}=\frac{1}{2}mv^2$
    $3.225\times 10^{-19}= \frac{1}{2}\times 9.11\times 10^{-31}\times v^2$
 
-
----
-- **Subject map:** [[Physics|Physics]]
+## Past Paper Questions (exambank.scot)
+### Wave-particle duality
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q16](https://exambank.scot/higher-physics/question/modern_2026_p1_q16) | Wave-particle duality | 1 | |
+| 2026 | [2026 Paper 2 Q7a (i)](https://exambank.scot/higher-physics/question/modern_2026_p2_q7) | Wave-particle duality | 1 | |
+| 2026 | [2026 Paper 2 Q7a (ii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q7) | Wave-particle duality | 3 | |
+| 2026 | [2026 Paper 2 Q7a (iii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q7) | Wave-particle duality | 1 | |
+| 2026 | [2026 Paper 2 Q7a (iv)](https://exambank.scot/higher-physics/question/modern_2026_p2_q7) | Wave-particle duality | 4 | |
+| 2026 | [2026 Paper 2 Q7b](https://exambank.scot/higher-physics/question/modern_2026_p2_q7) | Wave-particle duality | 2 | |
+| 2025 | [2025 Paper 1 Q14](https://exambank.scot/higher-physics/question/modern_2025_p1_q14) | Wave-particle duality | 1 | |
+| 2025 | [2025 Paper 1 Q15](https://exambank.scot/higher-physics/question/modern_2025_p1_q15) | Wave-particle duality | 1 | |
+| 2025 | [2025 Paper 2 Q8a](https://exambank.scot/higher-physics/question/modern_2025_p2_q8) | Wave-particle duality | 1 | |
+| 2025 | [2025 Paper 2 Q8b (i)](https://exambank.scot/higher-physics/question/modern_2025_p2_q8) | Wave-particle duality | 1 | |
+| 2025 | [2025 Paper 2 Q8b (ii)](https://exambank.scot/higher-physics/question/modern_2025_p2_q8) | Wave-particle duality | 3 | |
+| 2025 | [2025 Paper 2 Q8b (iii)](https://exambank.scot/higher-physics/question/modern_2025_p2_q8) | Wave-particle duality | 2 | |
+| 2024 | [2024 Paper 2 Q9a (i)](https://exambank.scot/higher-physics/question/modern_2024_p2_q9) | Wave-particle duality | 3 | |
+| 2024 | [2024 Paper 2 Q9a (ii)](https://exambank.scot/higher-physics/question/modern_2024_p2_q9) | Wave-particle duality | 2 | |
+| 2024 | [2024 Paper 2 Q9b](https://exambank.scot/higher-physics/question/modern_2024_p2_q9) | Wave-particle duality | 2 | |

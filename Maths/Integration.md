@@ -26,7 +26,7 @@ i.e. no roots, no variables in denominators, no un-expanded brackets.
 
 ## Basic integration
 To integrate with respect to $x$:
-![[Drawing 2026-11-18 13.56.11.excalidraw|520]]
+![[Integration of ax^n.excalidraw|520]]
 **Steps:**
 - ==🔴Increase power== by 1,
 - ==🔵divide== by new power
@@ -50,7 +50,7 @@ $\underline{=\frac{1}{2}\times \frac{x^4}{4}-3\times \frac{x^{\frac12}}{\frac{1}
 $\underline{=\frac{x^4}{8}-6x^{\frac12}+6x+c}$
 
 ## Definite integrals
-![[Drawing 2026-11-23 12.05.50.excalidraw|676]]
+![[Definite and indefinite integral.excalidraw|676]]
 ### Examples:
 1. Evaluate $\int^4_{1}3x~dx$
    $=\left[ \frac{3x^2}{2} \right]^4_{1}$
@@ -83,3 +83,65 @@ $$\int \cos x~dx=\sin x+c$$
 
 ---
 - **Subject map:** [[Maths|Maths]]
+
+## Past Paper Questions (exambank.scot)
+### Integrating
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q2](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q2) | Integrating | 4 | |
+| 2025 | [2025 Paper 1 Q3](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q3) | Integrating | 4 | |
+| 2025 | [2025 Paper 2 Q7](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q7) | Integrating | 2 | |
+| 2023 | [2023 Paper 1 Q6](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q6) | Integrating | 4 | |
+| 2023 | [2023 Paper 2 Q3](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q3) | Integrating | 2 | |
+| 2021 | [2021 Paper 1 Q7](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q7) | Integrating | 2 | |
+| 2021 | [2021 Paper 2 Q2](https://exambank.scot/higher-mathematics/question/modern_2021_p2_q2) | Integrating | 3 | |
+| 2019 | [2019 Paper 1 Q17b](https://exambank.scot/higher-mathematics/question/modern_2019_p1_q17) | Integrating | 2 | |
+| 2019 | [2019 Paper 2 Q2](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q2) | Integrating | 4 | |
+| 2017 | [2017 Paper 1 Q13](https://exambank.scot/higher-mathematics/question/modern_2017_p1_q13) | Integrating | 4 | |
+| 2016 | [2016 Paper 1 Q5](https://exambank.scot/higher-mathematics/question/modern_2016_p1_q5) | Integrating | 2 | |
+| 2016 | [2016 Paper 2 Q10b](https://exambank.scot/higher-mathematics/question/modern_2016_p2_q10) | Integrating | 1 | |
+| 2015 | [2015 Paper 2 Q7a](https://exambank.scot/higher-mathematics/question/modern_2015_p2_q7) | Integrating | 2 | |
+| 2015 | [2015 Paper 2 Q7c](https://exambank.scot/higher-mathematics/question/modern_2015_p2_q7) | Integrating | 2 | |
+
+### Definite integrals
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q10](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q10) | Definite integrals | 4 | |
+| 2024 | [2024 Paper 2 Q5](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q5) | Definite integrals | 3 | |
+| 2023 | [2023 Paper 1 Q11a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q11) | Definite integrals | 3 | |
+| 2023 | [2023 Paper 1 Q11b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q11) | Definite integrals | 1 | |
+| 2022 | [2022 Paper 1 Q6](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q6) | Definite integrals | 4 | |
+| 2019 | [2019 Paper 1 Q11](https://exambank.scot/higher-mathematics/question/modern_2019_p1_q11) | Definite integrals | 4 | |
+| 2018 | [2018 Paper 1 Q14](https://exambank.scot/higher-mathematics/question/modern_2018_p1_q14) | Definite integrals | 5 | |
+| 2015 | [2015 Paper 1 Q12](https://exambank.scot/higher-mathematics/question/modern_2015_p1_q12) | Definite integrals | 2 | |
+
+### Areas by integration
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 2 Q7](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q7) | Areas by integration | 4 | |
+| 2025 | [2025 Paper 2 Q3](https://exambank.scot/higher-mathematics/question/modern_2025_p2_q3) | Areas by integration | 4 | |
+| 2024 | [2024 Paper 2 Q7](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q7) | Areas by integration | 5 | |
+| 2023 | [2023 Paper 2 Q8](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q8) | Areas by integration | 5 | |
+| 2022 | [2022 Paper 2 Q4a](https://exambank.scot/higher-mathematics/question/modern_2022_p2_q4) | Areas by integration | 4 | |
+| 2022 | [2022 Paper 2 Q4b](https://exambank.scot/higher-mathematics/question/modern_2022_p2_q4) | Areas by integration | 3 | |
+| 2021 | [2021 Paper 1 Q9b](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q9) | Areas by integration | 5 | |
+| 2021 | [2021 Paper 2 Q6b](https://exambank.scot/higher-mathematics/question/modern_2021_p2_q6) | Areas by integration | 4 | |
+| 2019 | [2019 Paper 1 Q8a](https://exambank.scot/higher-mathematics/question/modern_2019_p1_q8) | Areas by integration | 1 | |
+| 2019 | [2019 Paper 1 Q8b](https://exambank.scot/higher-mathematics/question/modern_2019_p1_q8) | Areas by integration | 3 | |
+| 2018 | [2018 Paper 2 Q1](https://exambank.scot/higher-mathematics/question/modern_2018_p2_q1) | Areas by integration | 4 | |
+| 2017 | [2017 Paper 1 Q10a](https://exambank.scot/higher-mathematics/question/modern_2017_p1_q10) | Areas by integration | 5 | |
+| 2017 | [2017 Paper 1 Q10b](https://exambank.scot/higher-mathematics/question/modern_2017_p1_q10) | Areas by integration | 4 | |
+| 2016 | [2016 Paper 2 Q3b (ii)](https://exambank.scot/higher-mathematics/question/modern_2016_p2_q3) | Areas by integration | 4 | |
+| 2015 | [2015 Paper 2 Q4b](https://exambank.scot/higher-mathematics/question/modern_2015_p2_q4) | Areas by integration | 7 | |
+
+### Differential equations
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2025 | [2025 Paper 1 Q12](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q12) | Differential equations | 4 | |
+| 2023 | [2023 Paper 2 Q12](https://exambank.scot/higher-mathematics/question/modern_2023_p2_q12) | Differential equations | 4 | |
+| 2022 | [2022 Paper 2 Q6](https://exambank.scot/higher-mathematics/question/modern_2022_p2_q6) | Differential equations | 5 | |
+| 2021 | [2021 Paper 2 Q10b](https://exambank.scot/higher-mathematics/question/modern_2021_p2_q10) | Differential equations | 4 | |
+| 2019 | [2019 Paper 2 Q13](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q13) | Differential equations | 5 | |
+| 2018 | [2018 Paper 1 Q10](https://exambank.scot/higher-mathematics/question/modern_2018_p1_q10) | Differential equations | 4 | |
+| 2016 | [2016 Paper 2 Q9](https://exambank.scot/higher-mathematics/question/modern_2016_p2_q9) | Differential equations | 4 | |
+| 2015 | [2015 Paper 1 Q15](https://exambank.scot/higher-mathematics/question/modern_2015_p1_q15) | Differential equations | 6 | |

@@ -5,7 +5,7 @@ $$\text{for any angles A,B}$$
 This equation **is** on the formula list.
 $\sin(A+(-B))=\sin A\cos(-B)+\cos A\sin(-B)$
 $\sin A\cos B-\cos A\sin B$
-![[Drawing 2026-11-06 09.51.08.excalidraw|470]]
+![[Sin addition formula values.excalidraw|470]]
 #### Examples (A+B):
 1. Verify the formula when $A=30\degree$ and  $B=60\degree$
    ==🔴 Check both sides **have** the same values==
@@ -23,7 +23,7 @@ $\sin A\cos B-\cos A\sin B$
    Find the **exact value** of $\sin(A+B)$
    ==🔴 **What do we know?**==
    $A$  and $B$ are acute, so this is a right-angled triangle.
-   ![[Drawing 2026-11-09 00.09.27.excalidraw|436]]
+   ![[Cos addition formula.excalidraw|436]]
    $\sin(A+B)=\frac{3}{5}\times \frac{12}{13}+\frac{4}{5}\times\frac{5}{13}$
    $=\frac{36}{65}+\frac{20}{65}=\frac{56}{65}$
 
@@ -37,8 +37,28 @@ $\sin A\cos B-\cos A\sin B$
    $\cos P=\frac{4}{5}$, $\sin Q=\frac{5}{13}$
    **Show that** $\sin(P-Q)=\frac{16}{65}$
    $\sin(P-Q)=\sin P\cos Q-\cos P\sin Q$
-   ![[Drawing 2026-11-09 00.01.59.excalidraw]]
+   ![[Sin addition formula.excalidraw]]
    $=\frac{3}{5}\times \frac{12}{13}-\frac{4}{5}\times \frac{5}{13}$
    $=\frac{36}{65}-\frac{20}{65}$
    $=\frac{16}{65}$
    ==🔴 Shown==
+
+## Past Paper Questions (exambank.scot)
+### Addition and double angle formulae
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 1 Q4b (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 4 | |
+| 2026 | [2026 Paper 1 Q4b (ii)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 2 | |
+| 2026 | [2026 Paper 1 Q4c](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 2 Q15](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q15) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 1 | |
+| 2025 | [2025 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2024 | [2024 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2023 | [2023 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 2 | |
+| 2023 | [2023 Paper 1 Q4b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 3 | |
+| 2023 | [2023 Paper 1 Q13b (ii)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Addition and double angle formulae | 3 | |
+| 2022 | [2022 Paper 1 Q7a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q7) | Addition and double angle formulae | 1 | |

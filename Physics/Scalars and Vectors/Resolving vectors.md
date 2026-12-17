@@ -21,5 +21,3 @@ $$\text{y component}=R\sin\theta$$
 This is **not** in the data-sheet. A way to remember it is the CHAVS acronym: $\cos$ Horizontal and Vertical $\sin$
 
 This technique is used in [[Connected Forces]], [[Forces on an incline plane]] and [[Projectiles]].
----
-- **Subject map:** [[Physics|Physics]]

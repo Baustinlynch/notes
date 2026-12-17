@@ -34,3 +34,23 @@
    $4k^2\ge 0$ $\forall k$
    $1+4k^2\ge 0$ $\forall k$
    $b^2-4ac\ge 0 ~\forall k$ so the roots are always real
+
+## Past Paper Questions (exambank.scot)
+### Polynomials
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q11a (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q11) | Polynomials | 2 | |
+| 2026 | [2026 Paper 1 Q11b](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q11) | Polynomials | 4 | |
+| 2025 | [2025 Paper 1 Q7a](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q7) | Polynomials | 2 | |
+| 2025 | [2025 Paper 1 Q7b](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q7) | Polynomials | 3 | |
+| 2024 | [2024 Paper 1 Q10a](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q10) | Polynomials | 2 | |
+| 2024 | [2024 Paper 1 Q10b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q10) | Polynomials | 4 | |
+| 2024 | [2024 Paper 2 Q13](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q13) | Polynomials | 3 | |
+| 2023 | [2023 Paper 1 Q10a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q10) | Polynomials | 2 | |
+| 2023 | [2023 Paper 1 Q10b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q10) | Polynomials | 5 | |
+| 2022 | [2022 Paper 1 Q13a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q13) | Polynomials | 2 | |
+| 2022 | [2022 Paper 1 Q13a (ii)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q13) | Polynomials | 3 | |
+| 2021 | [2021 Paper 1 Q9a](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q9) | Polynomials | 2 | |
+| 2021 | [2021 Paper 1 Q10](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q10) | Polynomials | 4 | |
+| 2019 | [2019 Paper 2 Q10a](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q10) | Polynomials | 2 | |
+| 2019 | [2019 Paper 2 Q10b](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q10) | Polynomials | 5 | |

@@ -15,5 +15,23 @@ Airbags in cars are used to make the change in momentum (impulse) take a longer 
 This means that the force of the impact would be reduced.
 Think of the $Ft$ graph...
 ![[Airbag diagram.excalidraw]]
----
-- **Subject map:** [[Physics|Physics]]
+
+## Past Paper Questions (exambank.scot)
+### Collisions, explosions and impulse
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q4](https://exambank.scot/higher-physics/question/modern_2026_p1_q4) | Collisions, explosions and impulse | 1 | |
+| 2026 | [2026 Paper 1 Q5](https://exambank.scot/higher-physics/question/modern_2026_p1_q5) | Collisions, explosions and impulse | 1 | |
+| 2026 | [2026 Paper 1 Q6](https://exambank.scot/higher-physics/question/modern_2026_p1_q6) | Collisions, explosions and impulse | 1 | |
+| 2026 | [2026 Paper 2 Q14a (iii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q14) | Collisions, explosions and impulse | 2 | |
+| 2026 | [2026 Paper 2 Q14b](https://exambank.scot/higher-physics/question/modern_2026_p2_q14) | Collisions, explosions and impulse | 2 | |
+| 2025 | [2025 Paper 1 Q6](https://exambank.scot/higher-physics/question/modern_2025_p1_q6) | Collisions, explosions and impulse | 1 | |
+| 2025 | [2025 Paper 1 Q7](https://exambank.scot/higher-physics/question/modern_2025_p1_q7) | Collisions, explosions and impulse | 1 | |
+| 2025 | [2025 Paper 2 Q2a](https://exambank.scot/higher-physics/question/modern_2025_p2_q2) | Collisions, explosions and impulse | 1 | |
+| 2025 | [2025 Paper 2 Q2b](https://exambank.scot/higher-physics/question/modern_2025_p2_q2) | Collisions, explosions and impulse | 3 | |
+| 2025 | [2025 Paper 2 Q2c](https://exambank.scot/higher-physics/question/modern_2025_p2_q2) | Collisions, explosions and impulse | 4 | |
+| 2024 | [2024 Paper 1 Q6](https://exambank.scot/higher-physics/question/modern_2024_p1_q6) | Collisions, explosions and impulse | 1 | |
+| 2024 | [2024 Paper 2 Q1b (ii)](https://exambank.scot/higher-physics/question/modern_2024_p2_q1) | Collisions, explosions and impulse | 2 | |
+| 2024 | [2024 Paper 2 Q3](https://exambank.scot/higher-physics/question/modern_2024_p2_q3) | Collisions, explosions and impulse | 3 | |
+| 2024 | [2024 Paper 2 Q4b (i)](https://exambank.scot/higher-physics/question/modern_2024_p2_q4) | Collisions, explosions and impulse | 3 | |
+| 2024 | [2024 Paper 2 Q4b (ii)](https://exambank.scot/higher-physics/question/modern_2024_p2_q4) | Collisions, explosions and impulse | 1 | |

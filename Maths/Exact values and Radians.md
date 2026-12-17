@@ -1,8 +1,8 @@
 Some values of $\sin$,$\cos$,$\tan$ can be written exactly. It is important to remember them for many parts of the higher **course**, including radian measure and finding [[Surds|exact solutions]].
-![[Exact values **overview**.excalidraw|363]]
+![[Exact values overview.excalidraw|363]]
 
 ### For 30°
-![[Exact values 30|283]]
+![[Exact values30.excalidraw|283]]
 ### For 60°
 ![[Exact values60.excalidraw|305]]
 ### For 45°
@@ -15,7 +15,7 @@ $$\text{degrees}\leftrightarrow \text{radians}$$
 $$\text{centimetres}\leftrightarrow\text{inches}$$
 "One radian is the angle **subtended** at the center of a circle by an arc of one length radius."
 
-![[Radians **definition**.excalidraw|692]]
+![[Radians definition.excalidraw|692]]
 
 || Arc          | Angle in degrees | Angle in radians                             |
 || ------------ | ---------------- | -------------------------------------------- ||
@@ -51,3 +51,23 @@ You are often asked to give the max and min values of trig functions. It helps t
 
 ---
 - **Subject map:** [[Maths|Maths]]
+
+## Past Paper Questions (exambank.scot)
+### Addition and double angle formulae
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 1 Q4b (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 4 | |
+| 2026 | [2026 Paper 1 Q4b (ii)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 2 | |
+| 2026 | [2026 Paper 1 Q4c](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q4) | Addition and double angle formulae | 1 | |
+| 2026 | [2026 Paper 2 Q15](https://exambank.scot/higher-mathematics/question/modern_2026_p2_q15) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2025 | [2025 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 1 | |
+| 2025 | [2025 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (i)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 3 | |
+| 2024 | [2024 Paper 1 Q6a (ii)](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2024 | [2024 Paper 1 Q6b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q6) | Addition and double angle formulae | 1 | |
+| 2023 | [2023 Paper 1 Q4a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 2 | |
+| 2023 | [2023 Paper 1 Q4b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q4) | Addition and double angle formulae | 3 | |
+| 2023 | [2023 Paper 1 Q13b (ii)](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q13) | Addition and double angle formulae | 3 | |
+| 2022 | [2022 Paper 1 Q7a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q7) | Addition and double angle formulae | 1 | |

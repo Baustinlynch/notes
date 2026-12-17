@@ -1,6 +1,6 @@
 Refraction is the **change in speed and direction of a wave** as it passes from one medium to another.
 
-![[Refraction diagram]]
+![[Refraction diagram.excalidraw|692]]
 
 - More dense to less dense: bends away from the normal
 - Less dense to more dense: bends towards the normal
@@ -29,7 +29,7 @@ This gives the refractive index for the material the light is travelling into so
 | 40°          | 0.643             | 25°          | 0.423             |
 | 50°          | 0.766             | 30°          | 0.500             |
 | 60°          | 0.866             | 35°          | 0.574             |
-![[Drawing 2026-10-22 12.09.23.excalidraw]]
+![[Refraction ray diagram.excalidraw|463]]
 And the angle from the normal of the resultant refracted beam was recorded as $\theta_{2}$ in the table.
 
 **Conclusion:** The refractive index of a perspex block is calculated from the gradient of the $\sin \theta_1$ vs $\sin \theta_2$ graph.
@@ -37,16 +37,16 @@ And the angle from the normal of the resultant refracted beam was recorded as $\
 ##### Examples:
 
 1.
-   ![[Drawing 2026-10-22 12.42.48.excalidraw]]
+   ![[Refraction air to material x.excalidraw|547]]
    $n_{x}=\frac{\sin \theta_{1}}{\sin \theta_{2}}=\frac{\sin20}{\sin 16}$
    $n_{x}=1.24$
 2.
-   ![[Drawing 2026-10-22 12.54.50.excalidraw]]
+   ![[Refraction air to material y.excalidraw]]
    $n_{x}=\frac{\sin \theta_{1}}{\sin \theta_{2}}=\frac{\sin 30}{\sin{16}}$
 3.
-   ![[Drawing 2026-10-22 12.57.49.excalidraw]]
+   ![[Refraction critical angle.excalidraw]]
    Apply the principle of reversibility; to calculate this, we need to change the path of the light to be in the opposite direction:
-   ![[Drawing 2026-10-22 12.59.47.excalidraw]]
+   ![[Refraction Snell's law.excalidraw]]
    $n_{x}=\frac{\sin \theta_{1}}{\sin \theta_{2}}=\frac{\sin{21}}{\sin 15}$
    $n_{x}=1.384$
 
@@ -67,7 +67,7 @@ $$\sin \theta_c = \frac{1}{n}$$
 
 ### Diffraction Grating
 This consists of a number of equally spaced parallel, narrow slits. When a grating is placed in front of a monochromatic light source, an interference pattern is produced.
-![[Drawing 2026-11-05 12.00.40.excalidraw]]
+![[Diffraction grating.excalidraw|692]]
 There will be bright bands (fringes) caused by constructive interference when:
 $$d\sin \theta=m\lambda$$
 $d$ is the 'slit separation'
@@ -86,6 +86,22 @@ $$d=\text{slit separation}=\frac{\text{distance in m}}{\text{no. of lines}}$$
    $\lambda=\frac{\frac{0.001}{600}\sin17.8}{1}$
    $\lambda=6.09\times 10^{-7}$
 
-
----
-- **Subject map:** [[Physics|Physics]]
+## Past Paper Questions (exambank.scot)
+### Refraction of light
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q19](https://exambank.scot/higher-physics/question/modern_2026_p1_q19) | Refraction of light | 1 | |
+| 2026 | [2026 Paper 2 Q10a (i)](https://exambank.scot/higher-physics/question/modern_2026_p2_q10) | Refraction of light | 1 | |
+| 2026 | [2026 Paper 2 Q10a (ii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q10) | Refraction of light | 3 | |
+| 2026 | [2026 Paper 2 Q10a (iii)](https://exambank.scot/higher-physics/question/modern_2026_p2_q10) | Refraction of light | 3 | |
+| 2026 | [2026 Paper 2 Q10b](https://exambank.scot/higher-physics/question/modern_2026_p2_q10) | Refraction of light | 3 | |
+| 2025 | [2025 Paper 1 Q17](https://exambank.scot/higher-physics/question/modern_2025_p1_q17) | Refraction of light | 1 | |
+| 2025 | [2025 Paper 1 Q18](https://exambank.scot/higher-physics/question/modern_2025_p1_q18) | Refraction of light | 1 | |
+| 2024 | [2024 Paper 1 Q17](https://exambank.scot/higher-physics/question/modern_2024_p1_q17) | Refraction of light | 1 | |
+| 2024 | [2024 Paper 2 Q12a](https://exambank.scot/higher-physics/question/modern_2024_p2_q12) | Refraction of light | 2 | |
+| 2024 | [2024 Paper 2 Q12b](https://exambank.scot/higher-physics/question/modern_2024_p2_q12) | Refraction of light | 3 | |
+| 2024 | [2024 Paper 2 Q12c](https://exambank.scot/higher-physics/question/modern_2024_p2_q12) | Refraction of light | 2 | |
+| 2023 | [2023 Paper 1 Q18](https://exambank.scot/higher-physics/question/modern_2023_p1_q18) | Refraction of light | 1 | |
+| 2023 | [2023 Paper 2 Q11a (i)](https://exambank.scot/higher-physics/question/modern_2023_p2_q11) | Refraction of light | 3 | |
+| 2023 | [2023 Paper 2 Q11a (ii)](https://exambank.scot/higher-physics/question/modern_2023_p2_q11) | Refraction of light | 2 | |
+| 2023 | [2023 Paper 2 Q11b (i)](https://exambank.scot/higher-physics/question/modern_2023_p2_q11) | Refraction of light | 1 | |

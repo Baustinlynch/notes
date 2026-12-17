@@ -8,12 +8,12 @@ The **root** of a polynomial function is the value of the variable that makes th
 ## Polynomial division
 #### Grid Method
 1. Write two expressions for the area of the rectangle by first filling in the boxes with the equation, then filling the parts on the sides to complete the grid. 
-   ![[Drawing 2026-10-09 09.11.26.excalidraw]]
+   ![[Polynomial terms 1.excalidraw]]
 2. Write the second expressions for the area of each of these rectangles.
-   ![[Drawing 2026-10-09 09.16.36.excalidraw]]
+   ![[Factorising a cubic.excalidraw]]
 
 We can use this method for any polynomial.
-![[Drawing 2026-10-09 09.21.21.excalidraw]]
+![[Polynomial division by (x-3).excalidraw]]
 
 ### Remainder Theorem
 $$f(x)=(x-a)Q(x)+R$$
@@ -27,7 +27,7 @@ If a polynomial is divided by $(x-a)$, then the remainder is $f(a)$.
 ### Examples:
 1. Find an expression for: 
    $\underline{(x^3+9x^2+26x+30)\div(x+3)}$
-   ![[Drawing 2026-10-09 09.33.28.excalidraw]]
+   ![[Polynomial terms 2.excalidraw]]
 
 ## Factor theorem
 If $(x-a)$ is a factor of $f(x)$ then the remainder when we divide by $(x-a)$ is zero.
@@ -55,7 +55,7 @@ If $f(a)=0$ then $\color{blue}(x-a)\text{ is a factor of }f(x)$.
 To show that something (e.g. $(x+1)$) is a factor, solve using the **grid method** and state that the **remainder** is **equal to 0**.
 #### Examples:
 1. Show that $\underline{(x+1)}$ is a factor of $x^3+2x^2-5x-6$ and factorise fully
-   ![[Drawing 2026-10-21 15.07.05.excalidraw]]
+   ![[Polynomial division with remainder.excalidraw]]
    $\text{remainder}=0 \therefore (x+1) \text{ is a factor}$
 
 ### Factorise fully
@@ -66,7 +66,7 @@ To show that something (e.g. $(x+1)$) is a factor, solve using the **grid method
 ## Solving polynomial equations
 1. One solution of $x^3+3x^2-16x+48=0$ is $x=3$.
    Find the other solutions.
-   ![[Drawing 2026-11-01 17.47.47.excalidraw]]
+   ![[Polynomial terms 3.excalidraw]]
    $(x-3)(x^2-16)$
    $x=3$ or $x^2=16$
   $x=3$ or $x=\pm \sqrt{16}$
@@ -103,3 +103,23 @@ To show that something (e.g. $(x+1)$) is a factor, solve using the **grid method
    $m=-2$
 ---
 - **Subject map:** [[Maths|Maths]]
+
+## Past Paper Questions (exambank.scot)
+### Polynomials
+| Year | Question | Task | Marks | Worked answer |
+| ---- | -------- | ---- | ----- | ------------- |
+| 2026 | [2026 Paper 1 Q11a (i)](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q11) | Polynomials | 2 | |
+| 2026 | [2026 Paper 1 Q11b](https://exambank.scot/higher-mathematics/question/modern_2026_p1_q11) | Polynomials | 4 | |
+| 2025 | [2025 Paper 1 Q7a](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q7) | Polynomials | 2 | |
+| 2025 | [2025 Paper 1 Q7b](https://exambank.scot/higher-mathematics/question/modern_2025_p1_q7) | Polynomials | 3 | |
+| 2024 | [2024 Paper 1 Q10a](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q10) | Polynomials | 2 | |
+| 2024 | [2024 Paper 1 Q10b](https://exambank.scot/higher-mathematics/question/modern_2024_p1_q10) | Polynomials | 4 | |
+| 2024 | [2024 Paper 2 Q13](https://exambank.scot/higher-mathematics/question/modern_2024_p2_q13) | Polynomials | 3 | |
+| 2023 | [2023 Paper 1 Q10a](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q10) | Polynomials | 2 | |
+| 2023 | [2023 Paper 1 Q10b](https://exambank.scot/higher-mathematics/question/modern_2023_p1_q10) | Polynomials | 5 | |
+| 2022 | [2022 Paper 1 Q13a (i)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q13) | Polynomials | 2 | |
+| 2022 | [2022 Paper 1 Q13a (ii)](https://exambank.scot/higher-mathematics/question/modern_2022_p1_q13) | Polynomials | 3 | |
+| 2021 | [2021 Paper 1 Q9a](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q9) | Polynomials | 2 | |
+| 2021 | [2021 Paper 1 Q10](https://exambank.scot/higher-mathematics/question/modern_2021_p1_q10) | Polynomials | 4 | |
+| 2019 | [2019 Paper 2 Q10a](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q10) | Polynomials | 2 | |
+| 2019 | [2019 Paper 2 Q10b](https://exambank.scot/higher-mathematics/question/modern_2019_p2_q10) | Polynomials | 5 | |
