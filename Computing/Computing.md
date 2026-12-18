@@ -2,15 +2,13 @@
 
 ## Topics
 - [[SDD]]
-- [[WDD]]
 - [[Revision]]
 - [[Computer systems]]
 - [[Analysis]]
-- [[Implementation]]
+- [[SDD/Implementation]]
 - [[Development methodologies]]
-- [[Data Types and structures]]
-- [[Assignment, Concatenation & Sequence Constructs]]
-- [[Selection and conditional constructs]]
+- [[SDD/Implementation/Data Types and structures]]
+- [[SDD/Implementation/Selection and conditional constructs]]
 - [[Computer systems/Data representation]]
 - [[Revision/27th of April !!!]]
 - [[Revision/19th of may]]

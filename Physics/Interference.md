@@ -12,7 +12,7 @@ There is a central maxima where the path length for both waves is the same. This
 
 For a **minimum**, waves arrive out of phase, peak meets trough, so:
 $$\text{path difference}=\left( m+\frac{1}{2} \right)\lambda$$
-The first minimum is at $m=1+\frac{1}{2}$
+The first minimum is at $m=0+\frac{1}{2}$
 ## Past Paper Questions (exambank.scot)
 ### Interference
 | Year | Question | Task | Marks | Worked answer |

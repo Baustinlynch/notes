@@ -28,8 +28,8 @@ Particles may experience four forces; strong(nuclear) force, weak(nuclear) force
 | ---------------- | ----------- | ------------------------------------------------------ | -------------------------------------- | -------------- |
 | Electromagnetism | Photon      | Charge                                                 | $10^{-2}$                              | Infinite       |
 | Gravity          | Graviton    | Mass                                                   | $10^{-39}$                             | Infinite       |
-| Strong           | Gluons      | [Colour]((https://en.wikipedia.org/wiki/Color_charge)) | 1                                      | $10^{15}$      |
-| Weak             | $W^+,W^-,z$ | Weak charge                                            | $10^{-5}$                              | $10^{-18}$     |
+| Strong           | Gluons      | [Colour charge](https://en.wikipedia.org/wiki/Color_charge) | 1                                      | $10^{15}$      |
+| Weak             | $W^+, W^-, Z^0$ | Weak charge                                            | $10^{-5}$                              | $10^{-18}$     |
 
 
 ## Past Paper Questions 

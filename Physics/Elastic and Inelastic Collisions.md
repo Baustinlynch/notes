@@ -1,4 +1,4 @@
-In all collisions the momentum and **total** energy is conserved. Often **there** will be a loss of $E_{k}$. (The same conservation of momentum principle is covered in [[Momentum]].)
+In all collisions the momentum and **total** energy are conserved. Often **there is** a loss of $E_{k}$. (The same conservation of momentum principle is covered in [[Momentum]].)
 
 ## Example 
 Is this collision elastic?
