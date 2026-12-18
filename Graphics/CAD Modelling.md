@@ -1,4 +1,4 @@
-- **Subject map:** [[Graphics|Graphics]]
+- **Subject map:** [[School/Graphics/Graphics|Graphics]]
 
 CAD Modelling is part of the **Production** stage of the [[Course breakdown|Higher Graphics course]].
 

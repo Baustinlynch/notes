@@ -1,7 +1,7 @@
 ## Orthographic
 A 2D drawing that shows different views/sides of an object, often used for manufacturing.
 ![](https://cdn.hackclub.com/01a10c4e-348a-766b-b169-94a3bba3d47d/image.png)
-<!-- External image reference: https://cdn.hackclub.com/01a10c4e-348a-766b-b169-94a3bba3d47d/image.png -->
+
 ### How to identify
 - Includes dimensions
 - Drawn in 3rd angle projection
@@ -20,9 +20,6 @@ A sub-assembly is when components create an assembly that is used within another
 - Multiple components
 - In 3rd angle projection
 - No dimensions or hidden detail (usually)
-
----
-- **Subject map:** [[Graphics|Graphics]]
 
 ## Past Paper Questions (exambank.scot)
 ### Orthographic and detail views

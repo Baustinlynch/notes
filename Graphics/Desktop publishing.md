@@ -144,7 +144,7 @@ Thumbnails are quickly produced ideas for the layout of a presentation. The exam
 To avoid costly mistakes, proofs are printed and checked before the final print run.
 
 ---
-- **Subject map:** [[Graphics|Graphics]]
+- **Subject map:** [[School/Graphics/Graphics|Graphics]]
 
 ## Past Paper Questions (exambank.scot)
 ### DTP terms and techniques
