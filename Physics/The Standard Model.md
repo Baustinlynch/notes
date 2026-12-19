@@ -5,7 +5,7 @@
 ## Fermions
 - The full set of matter is composed of fermions.
 - Some of these never exist outside of the big bang, supernovae or particle accelerators.
-- The two types of fermions are [[#Hadrons]] and [[#Leptons]].
+- The two types of fermions are [[#hadrons|Hadrons]] and [[#leptons|Leptons]].
 	- Leptons are related to electrons.
 	- Hadrons are related to protons and neutrons.
 

@@ -112,12 +112,12 @@
 - [Related functions](https://exambank.scot/higher-mathematics#related-functions) — [[Functions from graphs]], [[Inverse Functions]]
 - [Completing the square](https://exambank.scot/higher-mathematics#completing-the-square) — [[Quadratics/Completed square form]]
 - [Composite and inverse functions](https://exambank.scot/higher-mathematics#composite-and-inverse-functions) — [[Inverse Functions]]
-- [Quadratics](https://exambank.scot/higher-mathematics#quadratics) — [[Quadratics]], [[Missing coefficients & Discriminant]]
+- [Quadratics](https://exambank.scot/higher-mathematics#quadratics) — [[Quadratics/Quadratic Inequations]], [[Missing coefficients & Discriminant]]
 - [Sequences](https://exambank.scot/higher-mathematics#sequences)
 - [Addition and double angle formulae](https://exambank.scot/higher-mathematics#addition-and-double-angle-formulae) — [[Formula for sin(A±B)]], [[Formula for cos(A±B)]]
 - [The wave function](https://exambank.scot/higher-mathematics#the-wave-function) — [[Wave functions]]
 - [Trigonometric equations](https://exambank.scot/higher-mathematics#trigonometric-equations) — [[Proving trig identities]], [[Related angles]]
-- [The straight line](https://exambank.scot/higher-mathematics#the-straight-line) — [[Straight line]], [[Perpendicular gradients]], [[Straight line/Collinearity]]
+- [The straight line](https://exambank.scot/higher-mathematics#the-straight-line) — [[Straight line/Collinearity]], [[Perpendicular gradients]]
 - [Circles](https://exambank.scot/higher-mathematics#circles) — [[Circles]]
 - [Vector connections](https://exambank.scot/higher-mathematics#vector-connections)
 - [The scalar product](https://exambank.scot/higher-mathematics#the-scalar-product)

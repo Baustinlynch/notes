@@ -17,7 +17,7 @@ b. *Use the equation to verify that the point (9, -18) is on the line*
 $$y=mx$$
 $$-2x=-2\times9=-18=y$$
 
-(For lines that do not pass through the origin, see [[Finding the equation of a straight line that doesn't (necessarily) pass through the origin.]]).
+(For lines that do not pass through the origin, see [[Finding the equation of a straight line that doesn't (necessarily) pass through the origin]]).
 
 ---
 
